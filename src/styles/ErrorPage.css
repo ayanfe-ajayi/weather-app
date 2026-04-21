@@ -1,0 +1,38 @@
+.error-page {
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--Neutral900);
+  font-family: "BricolageGrotesque", sans-serif;
+}
+
+.error-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+}
+
+.error-heading {
+  font-size: 3rem;
+  color: var(--Neutral0);
+  margin-bottom: 15px;
+}
+.error-message {
+  font-size: 1.2rem;
+  color: var(--Neutral300);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.retry-button {
+  all: unset;
+  padding: 5px 15px;
+  border-radius: 5px;
+  background-color: var(--Neutral800);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}

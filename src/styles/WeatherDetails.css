@@ -1,0 +1,46 @@
+.weather-details {
+  font-family: "DMSans", sans-serif;
+  width: 100%;
+  grid-area: details;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.weather-detail-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+  border-radius: 10px;
+  width: 25%;
+  height: 110px;
+  background-color: var(--Neutral700);
+  outline: 1px solid var(--Neutral600);
+}
+
+.detail-label {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--Neutral200);
+}
+
+.detail-value {
+  font-size: 1.5rem;
+  color: var(--Neutral0);
+}
+
+@media (max-width: 768px) {
+  .weather-details {
+    flex-wrap: wrap;
+    margin: 0 auto;
+    width: fit-content;
+    border: 5px solid green;
+  }
+
+  .weather-detail-item {
+    width: 47%;
+    flex-grow: 1;
+  }
+}

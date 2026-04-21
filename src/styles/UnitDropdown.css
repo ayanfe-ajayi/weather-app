@@ -1,0 +1,60 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.unit-dropdown {
+  position: absolute;
+  top: 58px;
+  right: 0;
+  width: 250px;
+  padding: 5px;
+  border-radius: 10px;
+  background: var(--Neutral800);
+  outline: 2px solid var(--Neutral600);
+  z-index: 10;
+}
+
+.system-switch {
+  all: unset;
+  box-sizing: border-box;
+  background-color: var(--Neutral700);
+  width: 100%;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.unit-section {
+  margin-bottom: 0.5rem;
+}
+.unit-title {
+  font-size: 1rem;
+  color: var(--Neutral300);
+}
+.unit-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.unit-options button {
+  all: unset;
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--Neutral800);
+  box-sizing: border-box;
+  width: 100%;
+  border-radius: 5px;
+  padding: 5px 0;
+  color: white;
+  padding: 5px;
+  border: none;
+  text-align: left;
+}
+
+.unit-options button.active {
+  background: var(--Neutral700);
+  color: white;
+}

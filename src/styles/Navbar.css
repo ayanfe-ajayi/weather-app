@@ -1,0 +1,31 @@
+.navbar {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1250px;
+  background-color: var(--Neutral900);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  font-family: "DMSans", sans-serif;
+  position: relative;
+}
+
+.logo {
+  width: 12rem;
+}
+
+.dropdown-menu {
+  all: unset;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  background-color: var(--Neutral600);
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+.dropdown-menu span {
+  color: white;
+}

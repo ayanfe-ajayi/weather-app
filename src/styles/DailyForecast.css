@@ -1,0 +1,56 @@
+.daily-forecast {
+  font-family: "DMSans", sans-serif;
+  grid-area: daily;
+}
+
+.daily-forecast-title {
+  font-size: 1.2em;
+  font-weight: 500;
+  color: var(--Neutral0);
+  margin-bottom: 20px;
+}
+
+.daily-forecast-item-wrapper {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.daily-forecast-item-wrapper .weather-icon {
+  width: 50px;
+  height: 50px;
+}
+
+.daily-forecast-item {
+  padding: 5px;
+  border-radius: 10px;
+  background-color: var(--Neutral700);
+  outline: 1px solid var(--Neutral600);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 14%;
+  height: 170px;
+  font-size: 1.2rem;
+}
+
+.temp-range {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .daily-forecast-item {
+    width: 31%;
+  }
+
+  .daily-forecast-item-wrapper {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+}

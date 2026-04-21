@@ -1,0 +1,105 @@
+.hourly-forecast {
+  grid-area: hourly;
+  background-color: var(--Neutral800);
+  border-radius: 15px;
+  padding: 20px;
+  font-family: "DMSans", sans-serif;
+}
+
+.hourly-forecast-item-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  height: 580px;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: thin;
+}
+
+.hourly-forecast-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.hourly-forecast-dropdown {
+  background-color: var(--Neutral600);
+  font-size: 1em;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  z-index: 11;
+}
+
+.hourly-forecast-item {
+  width: 100%;
+  background-color: var(--Neutral700);
+  border: 2px solid var(--Neutral600);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 10px;
+  scroll-snap-align: start;
+  height: 75px;
+}
+
+.icon-hour {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.temp {
+  font-size: 1.2em;
+}
+
+.active {
+  background-color: var(--Neutral600);
+  border-radius: 5px;
+  color: var(--Neutral0);
+}
+
+.hourly-forecast-dropdown div {
+  cursor: pointer;
+  margin-bottom: 5px;
+  padding: 5px;
+}
+
+.weather-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.hourly-forecast-dropdown {
+  position: absolute;
+  top: 50px;
+  right: 1px;
+  width: 200px;
+  background-color: var(--Neutral800);
+  border: 3px solid var(--Neutral600);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown button {
+  all: unset;
+  display: flex;
+  gap: 5px;
+  padding: 5px 15px;
+  background-color: var(--Neutral600);
+  color: var(--Neutral0);
+  border-radius: 5px;
+}

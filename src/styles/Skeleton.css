@@ -1,0 +1,67 @@
+.skeleton {
+  font-family: "DMSans", sans-serif;
+  width: 100%;
+  max-width: 1250px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-areas:
+    "card hourly"
+    "details hourly"
+    "daily hourly";
+  gap: 2rem;
+  z-index: 50;
+  opacity: 0.9;
+}
+
+.weather-card-skeleton {
+  grid-area: card;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 275px;
+  background-color: var(--Neutral800);
+  border-radius: 15px;
+}
+
+.loading-icon {
+  width: 50px;
+  height: 50px;
+}
+
+.weather-details-skeleton {
+  font-family: "DMSans", sans-serif;
+  width: 100%;
+  grid-area: details;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.daily-forecast-skeleton {
+  font-family: "DMSans", sans-serif;
+  grid-area: daily;
+  width: 100%;
+}
+
+.hourly-forecast-skeleton {
+  grid-area: hourly;
+  background-color: var(--Neutral800);
+  border-radius: 15px;
+  padding: 20px;
+  min-width: 250px;
+  font-family: "DMSans", sans-serif;
+}
+
+@media (max-width: 768px) {
+  .skeleton {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "card"
+      "hourly"
+      "details"
+      "daily";
+  }
+}
