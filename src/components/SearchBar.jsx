@@ -4,7 +4,7 @@ import RecentSearchDropdown from "./RecentSearchDropDown";
 import "../styles/SearchBar.css";
 
 function SearchBar({ recentSearches, onSearch }) {
-  const [query, setQuery] = useState("Berlin");
+  const [query, setQuery] = useState("");
   const [isopen, setIsOpen] = useState(false);
   const wrapperRef = useRef();
 
